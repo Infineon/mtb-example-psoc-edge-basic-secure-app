@@ -7,7 +7,7 @@ This code example has a three project structure: CM33 secure, CM33 non-secure, a
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-psoc-edge-basic-secure-app)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyMzg1MzciLCJTcGVjIE51bWJlciI6IjAwMi0zODUzNyIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IEVkZ2UgTUNVOiBCYXNpYyBzZWN1cmUgYXBwbGljYXRpb24iLCJyaWQiOiJ2YXN1bWEubmFyYXlhbmFAaW5maW5lb24uY29tIiwiRG9jIHZlcnNpb24iOiIyLjUuMCIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJJQ1ciLCJEb2MgRmFtaWx5IjoiUFNPQyJ9)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyMzg1MzciLCJTcGVjIE51bWJlciI6IjAwMi0zODUzNyIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IEVkZ2UgTUNVOiBCYXNpYyBzZWN1cmUgYXBwbGljYXRpb24iLCJyaWQiOiJ2YXN1bWEubmFyYXlhbmFAaW5maW5lb24uY29tIiwiRG9jIHZlcnNpb24iOiIyLjUuMSIsIkRvYyBMYW5ndWFnZSI6IkVuZ2xpc2giLCJEb2MgRGl2aXNpb24iOiJNQ0QiLCJEb2MgQlUiOiJJQ1ciLCJEb2MgRmFtaWx5IjoiUFNPQyJ9)
 
 See the [Design and implementation](docs/design_and_implementation.md) for the functional description of this code example.
 
@@ -179,7 +179,7 @@ Ownership of the device should be transferred to yourself before changing the po
    ![](images/epss-csr-submission.jpg)
 
 
-7. Provision the device with the new key and certificate to transfer the ownserhip
+7. Provision the device with the new key and certificate to transfer the ownership
 
     ```
     edgeprotecttools -t pse8xs2 provision-device -p policy/policy_oem_provisioning.json --key keys/oem_private_key_0.pem --ifx-oem-cert packets/apps/prov_oem/oem_cert.bin
@@ -192,7 +192,7 @@ Ownership of the device should be transferred to yourself before changing the po
 
 To enable secure boot in the PSOC&trade; Edge device, provision it with the `secure_boot` flag set to "true" in the OEM policy.
 
-The OEM policy file (*policy_oem_provisioning.json*) is located in the *[application directory]/policy/* directory, which is created when `edgeprotecttools` is initialized. For `edgeprotecttools` initilization, see Section 2.2.2.1 of "Getting started with PSOC&trade; Edge security".
+The OEM policy file (*policy_oem_provisioning.json*) is located in the *[application directory]/policy/* directory, which is created when `edgeprotecttools` is initialized. For `edgeprotecttools` initialization, see Section 2.2.2.1 of "Getting started with PSOC&trade; Edge security".
 
 1. In the OEM policy make the following changes:
 
@@ -233,7 +233,7 @@ The OEM policy file (*policy_oem_provisioning.json*) is located in the *[applica
 
 **Enable postbuild signing for this example**
 
-Once the device is succesfully provisioned to enable the secure boot feature, extended boot will launch the first user application only if the image signature has been succesfully verified.
+Once the device is successfully provisioned to enable the secure boot feature, extended boot will launch the first user application only if the image signature has been successfully verified.
 
 1. To boot the application successfully, sign the first user application (*proj_cm33_s*) with the same key you used for taking the device ownership
 
@@ -324,6 +324,7 @@ Document title: *CE238537* – *PSOC&trade; Edge MCU: Basic secure application*
  2.4.0   | Added information to determine silicon revision before using Edge Protect Tools commands <br> Added support for PQC <br> Updated design files to improve functionality
  2.4.1   | ECO configurations update for KIT_PSE84_HMI
  2.5.0   | Added support for KIT_PSE846_EVAL_EPC2
+ 2.5.1   | Minor README updates
 <br>
 
 All referenced product or service names and trademarks are the property of their respective owners.
